@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "Python reference model only; no Lean kernel, no LLM, no real tools",
+  "state_count": 4,
+  "action_count": 5,
+  "state_action_transitions_checked": 20,
+  "agent_only_traces_checked": 3906,
+  "maximum_trace_length": 5,
+  "manual_checks": {
+    "unreviewed publication denied": true,
+    "trusted review permits publication": true,
+    "editing invalidates approval": true,
+    "publication consumes approval": true,
+    "unrecognized input denied": true
+  },
+  "lean_kernel_status": "not run by this Python script; see LEAN_VERIFICATION.txt for applicant-reported Lean compilation"
+}

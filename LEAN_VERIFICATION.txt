@@ -1,0 +1,17 @@
+Applicant-reported local Lean verification, December 15, 2026
+Source: Rafik Zeraoulia's Windows command-prompt transcript shared with ChatGPT.
+This is not a GitHub Actions log or an independently reproduced compiler run.
+
+Command:
+lake env lean LeanGuard.lean
+
+Reported output:
+false
+true
+{ reviewed := false, everPublished := false }
+{ reviewed := false, everPublished := true }
+'LeanGuard.initial_trace_safe' depends on axioms: [propext, Classical.choice]
+
+The command output reports no compiler errors. The main theorem's printed
+dependency list does not contain sorryAx. The exact active Lean version was
+not included in the transcript; the supplied toolchain is the target version.
